@@ -1,0 +1,13 @@
+[package]
+name = "tool-result-aggregator"
+version = "0.1.0"
+edition = "2021"
+description = "Collect and merge multiple tool call results into a single JSON object"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/tool-result-aggregator-rs"
+keywords = ["llm", "agent", "tools", "aggregation", "json"]
+categories = ["data-structures"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
+serde_json = "1"
