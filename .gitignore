@@ -1,0 +1,10 @@
+# Compiled output
+/target
+
+# Cargo.lock is conventionally not committed for libraries
+Cargo.lock
+
+# Backup and editor files
+**/*.rs.bk
+*.log
+.DS_Store
